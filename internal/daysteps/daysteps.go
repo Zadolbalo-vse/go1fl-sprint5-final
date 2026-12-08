@@ -12,8 +12,8 @@ import (
 )
 
 type DaySteps struct {
-	Steps    int           
-	Duration time.Duration 
+	Steps    int
+	Duration time.Duration
 	personaldata.Personal
 }
 
